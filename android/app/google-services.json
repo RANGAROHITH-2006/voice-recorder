@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "60883732731",
+    "project_id": "voice-recorder-b834d",
+    "storage_bucket": "voice-recorder-b834d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:60883732731:android:571f71dab70dd2f2f0085e",
+        "android_client_info": {
+          "package_name": "com.example.voice_recorder"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "60883732731-6n96eb9jf1432btgtjqph3armjja0iia.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.voice_recorder",
+            "certificate_hash": "b10294613df46445a4fd7872e854fcde3455411e"
+          }
+        },
+        {
+          "client_id": "60883732731-0h7tv509kbv68en18a7s8q29oc675ivl.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCmw7if6032WWyinY7739ccoCsG1cpZO3I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "60883732731-0h7tv509kbv68en18a7s8q29oc675ivl.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
